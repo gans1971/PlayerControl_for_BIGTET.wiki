@@ -4,6 +4,21 @@
 - ファイル保存後、scoreboard.js が json の変更を検知してHTMLに反映
 
 ## stremacontrol.json 書式
+```json
+{
+ "stage": "水曜フリプ",
+ "pName1": "ガンズ",
+ "pName2": "NIM",
+ "pScore1": "792",
+ "pScore2": "998",
+ "pTwitter1": "@PTARMI_GANS",
+ "pTwitter2": "@NimTak",
+ "pCountry1": "blk",
+ "pCountry2": "blk",
+ "timestamp": "1656151419511"
+}
+```
+
 プロパティ | サンプル値 | 解説
 -- | -- | --
 stage | "水曜フリプ" | 大会・イベント名など中央に表示される文字改行位置に</br>タグを挿入複数行時のフォントサイズ調整に <font size=##> タグを設定
