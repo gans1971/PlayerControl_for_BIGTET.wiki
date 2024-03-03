@@ -1,1 +1,1 @@
-Welcome to the PlayerControl_for_BIGTET wiki!
+PlayerControl_for_BIGTET の内部仕様、便利な使い方をまとめます
