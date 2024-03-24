@@ -1,5 +1,5 @@
 ### 概要
-  * StreamControl-for-UMBR の Twitter 欄と同じ設定です。
+  * StreamControl-for-UMBR の twitter 文字列（サブ情報）を設定します。
   * プレイヤー名とサブ情報が5秒毎に切り替わります。
 <img src="https://user-images.githubusercontent.com/7456610/233836675-8143dea5-4b4b-4b45-9699-29a2cb8c3df4.gif" width="480">
 
