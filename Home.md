@@ -1,1 +1,1 @@
-Welcome to the PlayerControl_for_BIGTET wiki!
+右側のメニューから各操作方法を参照してください。
